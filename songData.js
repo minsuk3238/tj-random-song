@@ -1,572 +1,804 @@
 // TJ Karaoke Monthly TOP 100 Database (1980-2026)
-// Total Entries: 48850
-// Auto-updated on 2026-10-15
+// Total Entries: 48950
+// Auto-updated on 2026-11-01
 
 const SONG_DATABASE = [
   {
     "year": 2026,
-    "month": 10,
+    "month": 11,
     "rank": 1,
+    "title": "퇴사할게여 (Narr. 기안84)",
+    "artist": "소연 (SOYEON)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 2,
     "title": "LOVE ATTACK",
     "artist": "RESCENE (리센느)",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 2,
+    "month": 11,
+    "rank": 3,
+    "title": "꿈꾸던 어른이 되었나요?",
+    "artist": "머무르",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 4,
     "title": "갑자기",
     "artist": "아이오아이 (I.O.I)",
     "genre": "댄스"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 3,
-    "title": "REDRED",
-    "artist": "CORTIS (코르티스)",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 4,
-    "title": "LEMONADE",
-    "artist": "aespa",
-    "genre": "댄스"
-  },
-  {
-    "year": 2026,
-    "month": 10,
+    "month": 11,
     "rank": 5,
-    "title": "It's Me",
-    "artist": "아일릿(ILLIT)",
-    "genre": "댄스"
+    "title": "NEON",
+    "artist": "A2O & A2O LITE",
+    "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
+    "month": 11,
     "rank": 6,
-    "title": "Drowning",
-    "artist": "WOODZ",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 7,
-    "title": "Pretty Girl",
-    "artist": "RESCENE (리센느)",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 8,
-    "title": "캐치 캐치",
-    "artist": "YENA (최예나)",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 9,
-    "title": "소문의 낙원",
-    "artist": "AKMU (악뮤)",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 10,
-    "title": "사랑하게 될 거야",
-    "artist": "한로로",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 11,
     "title": "BAD",
     "artist": "ATEEZ (에이티즈)",
     "genre": "댄스"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 12,
-    "title": "Good Goodbye",
-    "artist": "화사 (HWASA)",
-    "genre": "댄스"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 13,
-    "title": "0＋0",
-    "artist": "한로로",
+    "month": 11,
+    "rank": 7,
+    "title": "REDRED",
+    "artist": "CORTIS (코르티스)",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 14,
-    "title": "여름아 부탁해",
-    "artist": "볼빨간사춘기",
+    "month": 11,
+    "rank": 8,
+    "title": "Drowning",
+    "artist": "WOODZ",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 15,
-    "title": "타임캡슐",
-    "artist": "다비치",
-    "genre": "댄스"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 16,
-    "title": "기쁨, 슬픔, 아름다운 마음",
-    "artist": "AKMU (악뮤)",
+    "month": 11,
+    "rank": 9,
+    "title": "Pretty Girl",
+    "artist": "RESCENE (리센느)",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 17,
-    "title": "BANG BANG",
-    "artist": "IVE (아이브)",
-    "genre": "록/밴드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 18,
-    "title": "Popcorn",
-    "artist": "도경수 (D.O.)",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 19,
-    "title": "404 (New Era)",
-    "artist": "KiiiKiii (키키)",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 20,
-    "title": "RUDE!",
-    "artist": "Hearts2Hearts (하츠투하츠)",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 21,
-    "title": "만찬가",
-    "artist": "태연 (TAEYEON)",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 22,
-    "title": "뛰어(JUMP)",
-    "artist": "BLACKPINK",
-    "genre": "댄스"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 23,
+    "month": 11,
+    "rank": 10,
     "title": "Deja Vu",
     "artist": "RESCENE (리센느)",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 24,
-    "title": "Golden",
-    "artist": "HUNTR/X & EJAE & Audrey Nuna & REI AMI & KPop Demon Hunters Cast",
+    "month": 11,
+    "rank": 11,
+    "title": "마음의 숲",
+    "artist": "조선힙합",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 25,
-    "title": "모르시나요 (Prod. by 로코베리)",
-    "artist": "조째즈",
+    "month": 11,
+    "rank": 12,
+    "title": "It's Me",
+    "artist": "아일릿(ILLIT)",
+    "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 13,
+    "title": "사랑하게 될 거야",
+    "artist": "한로로",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 26,
-    "title": "너에게 닿기를",
-    "artist": "10CM",
+    "month": 11,
+    "rank": 14,
+    "title": "LEMONADE",
+    "artist": "aespa",
+    "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 15,
+    "title": "만찬가",
+    "artist": "태연 (TAEYEON)",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 27,
+    "month": 11,
+    "rank": 16,
     "title": "생각을 멈추다 보면",
     "artist": "최유리",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 28,
+    "month": 11,
+    "rank": 17,
+    "title": "Good Goodbye",
+    "artist": "화사 (HWASA)",
+    "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 18,
+    "title": "캐치 캐치",
+    "artist": "YENA (최예나)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 19,
+    "title": "Popcorn",
+    "artist": "도경수 (D.O.)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 20,
+    "title": "소문의 낙원",
+    "artist": "AKMU (악뮤)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 21,
+    "title": "타임캡슐",
+    "artist": "다비치",
+    "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 22,
+    "title": "0＋0",
+    "artist": "한로로",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 23,
     "title": "내게 사랑이 뭐냐고 물어본다면",
     "artist": "로이킴",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 29,
-    "title": "어제보다 슬픈 오늘",
-    "artist": "우디 (Woody)",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 30,
-    "title": "Blue Valentine",
-    "artist": "NMIXX",
-    "genre": "댄스"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 31,
-    "title": "청춘만화",
-    "artist": "이무진",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 32,
-    "title": "멸종위기사랑",
-    "artist": "이찬혁",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 33,
+    "month": 11,
+    "rank": 24,
     "title": "BiiiG",
     "artist": "BIGBANG (빅뱅)",
     "genre": "댄스"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 34,
-    "title": "HAPPY",
-    "artist": "DAY6 (데이식스)",
-    "genre": "록/밴드"
+    "month": 11,
+    "rank": 25,
+    "title": "기쁨, 슬픔, 아름다운 마음",
+    "artist": "AKMU (악뮤)",
+    "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 35,
+    "month": 11,
+    "rank": 26,
+    "title": "어제보다 슬픈 오늘",
+    "artist": "우디 (Woody)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 27,
+    "title": "모르시나요 (Prod. by 로코베리)",
+    "artist": "조째즈",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 28,
     "title": "봄 내음보다 너를",
     "artist": "김나영",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 36,
+    "month": 11,
+    "rank": 29,
+    "title": "Skibidi",
+    "artist": "소녀시대-효리수 (Girls' Generation-HRS)",
+    "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 30,
+    "title": "RUDE!",
+    "artist": "Hearts2Hearts (하츠투하츠)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 31,
+    "title": "BANG BANG",
+    "artist": "IVE (아이브)",
+    "genre": "록/밴드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 32,
+    "title": "너에게 닿기를",
+    "artist": "10CM",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 33,
+    "title": "청춘만화",
+    "artist": "이무진",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 34,
     "title": "너의 모든 순간",
     "artist": "성시경",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 37,
+    "month": 11,
+    "rank": 35,
+    "title": "뛰어(JUMP)",
+    "artist": "BLACKPINK",
+    "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 36,
     "title": "어떻게 이별까지 사랑하겠어, 널 사랑하는 거지",
     "artist": "AKMU (악뮤)",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 38,
-    "title": "한 페이지가 될 수 있게",
-    "artist": "DAY6 (데이식스)",
-    "genre": "록/밴드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 39,
-    "title": "Whiplash",
-    "artist": "aespa",
-    "genre": "댄스"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 40,
-    "title": "Pretender",
-    "artist": "OFFICIAL HIGE DANDISM",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 41,
-    "title": "HOME SWEET HOME (Feat. 태양 & 대성)",
-    "artist": "G-DRAGON",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 42,
+    "month": 11,
+    "rank": 37,
     "title": "벌써 일년",
     "artist": "브라운 아이즈",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 43,
-    "title": "입춘",
-    "artist": "한로로",
+    "month": 11,
+    "rank": 38,
+    "title": "404 (New Era)",
+    "artist": "KiiiKiii (키키)",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 44,
-    "title": "시작의 아이",
-    "artist": "마크툽 (Maktub)",
+    "month": 11,
+    "rank": 39,
+    "title": "Golden",
+    "artist": "HUNTR/X & EJAE & Audrey Nuna & REI AMI & KPop Demon Hunters Cast",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 45,
-    "title": "toxic till the end",
-    "artist": "로제 (ROSÉ)",
+    "month": 11,
+    "rank": 40,
+    "title": "멸종위기사랑",
+    "artist": "이찬혁",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 46,
-    "title": "소나기",
-    "artist": "이클립스 (ECLIPSE)",
+    "month": 11,
+    "rank": 41,
+    "title": "여름아 부탁해",
+    "artist": "볼빨간사춘기",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 47,
-    "title": "나는 반딧불",
-    "artist": "황가람",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 48,
-    "title": "어땠을까 (Feat. 박정현)",
-    "artist": "싸이 (Psy)",
+    "month": 11,
+    "rank": 42,
+    "title": "Blue Valentine",
+    "artist": "NMIXX",
     "genre": "댄스"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 49,
+    "month": 11,
+    "rank": 43,
+    "title": "HAPPY",
+    "artist": "DAY6 (데이식스)",
+    "genre": "록/밴드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 44,
     "title": "천상연",
     "artist": "이창섭",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 50,
-    "title": "like JENNIE",
-    "artist": "제니 (JENNIE)",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 51,
-    "title": "그대 작은 나의 세상이 되어",
-    "artist": "카더가든",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 52,
-    "title": "예뻤어",
+    "month": 11,
+    "rank": 45,
+    "title": "한 페이지가 될 수 있게",
     "artist": "DAY6 (데이식스)",
     "genre": "록/밴드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 53,
-    "title": "APT.",
-    "artist": "로제 (ROSÉ) & Bruno Mars",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 54,
-    "title": "Welcome to the Show",
-    "artist": "DAY6 (데이식스)",
-    "genre": "록/밴드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 55,
+    "month": 11,
+    "rank": 46,
     "title": "주저하는 연인들을 위해",
     "artist": "잔나비",
     "genre": "록/밴드"
   },
   {
     "year": 2026,
-    "month": 10,
+    "month": 11,
+    "rank": 47,
+    "title": "Dear my crazy soulmate",
+    "artist": "아이유 (IU)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 48,
+    "title": "toxic till the end",
+    "artist": "로제 (ROSÉ)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 49,
+    "title": "Whiplash",
+    "artist": "aespa",
+    "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 50,
+    "title": "시작의 아이",
+    "artist": "마크툽 (Maktub)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 51,
+    "title": "나는 반딧불",
+    "artist": "황가람",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 52,
+    "title": "그대 작은 나의 세상이 되어",
+    "artist": "카더가든",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 53,
+    "title": "소나기",
+    "artist": "이클립스 (ECLIPSE)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 54,
+    "title": "HOME SWEET HOME (Feat. 태양 & 대성)",
+    "artist": "G-DRAGON",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 55,
+    "title": "입춘",
+    "artist": "한로로",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
     "rank": 56,
-    "title": "REBEL HEART",
-    "artist": "IVE (아이브)",
+    "title": "예뻤어",
+    "artist": "DAY6 (데이식스)",
     "genre": "록/밴드"
   },
   {
     "year": 2026,
-    "month": 10,
+    "month": 11,
     "rank": 57,
-    "title": "에피소드",
-    "artist": "이무진",
-    "genre": "발라드"
+    "title": "노스탈지아",
+    "artist": "BIG Naughty (서동현)",
+    "genre": "힙합"
   },
   {
     "year": 2026,
-    "month": 10,
+    "month": 11,
     "rank": 58,
-    "title": "사건의 지평선",
-    "artist": "윤하 (YOUNHA)",
+    "title": "연애의 조건 (Love Options)",
+    "artist": "베스티",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
+    "month": 11,
     "rank": 59,
-    "title": "사랑인가 봐",
-    "artist": "멜로망스 (MeloMance)",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 60,
     "title": "모든 날, 모든 순간 (Every day, Every Moment)",
     "artist": "폴킴",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
+    "month": 11,
+    "rank": 60,
+    "title": "Pretender",
+    "artist": "OFFICIAL HIGE DANDISM",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
     "rank": 61,
-    "title": "Lemon Tang",
-    "artist": "Hearts2Hearts (하츠투하츠)",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 62,
-    "title": "Die With A Smile",
-    "artist": "Lady Gaga & Bruno Mars",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 63,
-    "title": "Less than a Lover",
-    "artist": "제니 (JENNIE)",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 64,
-    "title": "고민중독",
-    "artist": "QWER",
-    "genre": "록/밴드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 65,
-    "title": "붉은 노을",
-    "artist": "BIGBANG (빅뱅)",
-    "genre": "댄스"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 66,
     "title": "달리 표현할 수 없어요",
     "artist": "로이킴",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 67,
-    "title": "Soda Pop",
-    "artist": "Saja Boys & Andrew Choi & Neckwav & Danny Chung & Kevin Woo & samUIL Lee & KPop Demon Hunters Cast",
+    "month": 11,
+    "rank": 62,
+    "title": "에피소드",
+    "artist": "이무진",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 68,
-    "title": "Love Love Love (Feat. Yoong Jin of Casker))",
-    "artist": "에픽하이 (EPIK HIGH)",
-    "genre": "힙합"
+    "month": 11,
+    "rank": 63,
+    "title": "CRASH",
+    "artist": "ALLDAY PROJECT",
+    "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
+    "month": 11,
+    "rank": 64,
+    "title": "참 다행이야",
+    "artist": "에스파파(S.Papa.)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 65,
+    "title": "Welcome to the Show",
+    "artist": "DAY6 (데이식스)",
+    "genre": "록/밴드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 66,
+    "title": "그대만 있다면 (여름날 우리 X 너드커넥션 (Nerd Connection))",
+    "artist": "너드커넥션 (Nerd Connection)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 67,
+    "title": "Die With A Smile",
+    "artist": "Lady Gaga & Bruno Mars",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 68,
+    "title": "이 별로부터",
+    "artist": "아이유 (IU)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
     "rank": 69,
+    "title": "다정히 내 이름을 부르면",
+    "artist": "경서예지 & 전건호",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 70,
+    "title": "APT.",
+    "artist": "로제 (ROSÉ) & Bruno Mars",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 71,
+    "title": "숲",
+    "artist": "최유리",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 72,
+    "title": "사랑인가 봐",
+    "artist": "멜로망스 (MeloMance)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 73,
+    "title": "like JENNIE",
+    "artist": "제니 (JENNIE)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 74,
     "title": "떠나가요, 떠나지마요 : 시대를 초월한 마음",
     "artist": "순순희 (기태) & 백예슬",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 70,
+    "month": 11,
+    "rank": 75,
+    "title": "어땠을까 (Feat. 박정현)",
+    "artist": "싸이 (Psy)",
+    "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 76,
+    "title": "희재",
+    "artist": "성시경",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 77,
+    "title": "붉은 노을",
+    "artist": "BIGBANG (빅뱅)",
+    "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 78,
+    "title": "사건의 지평선",
+    "artist": "윤하 (YOUNHA)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 79,
+    "title": "Love Love Love (Feat. Yoong Jin of Casker))",
+    "artist": "에픽하이 (EPIK HIGH)",
+    "genre": "힙합"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 80,
+    "title": "REBEL HEART",
+    "artist": "IVE (아이브)",
+    "genre": "록/밴드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 81,
     "title": "MY LOVE (2025)",
     "artist": "이예은 & 아샤트리 & 전건호",
     "genre": "발라드"
   },
   {
     "year": 2026,
-    "month": 10,
-    "rank": 71,
+    "month": 11,
+    "rank": 82,
+    "title": "슬픈 초대장",
+    "artist": "순순희 (지환)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 83,
+    "title": "어른",
+    "artist": "Sondia",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 84,
+    "title": "Pop Off Pop Off",
+    "artist": "KiiiKiii (키키)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 85,
+    "title": "비의 랩소디",
+    "artist": "임재현",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 86,
+    "title": "심 (心)",
+    "artist": "DK (디셈버)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 87,
+    "title": "고민중독",
+    "artist": "QWER",
+    "genre": "록/밴드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 88,
+    "title": "사랑은 늘 도망가",
+    "artist": "임영웅",
+    "genre": "트로트"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 89,
+    "title": "Stay",
+    "artist": "The Kid LAROI & Justin Bieber",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 90,
+    "title": "헤어지자 말해요",
+    "artist": "박재정",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 91,
+    "title": "FAMOUS",
+    "artist": "ALLDAY PROJECT",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 92,
+    "title": "시작의 아이 ❍",
+    "artist": "박다혜 & 마크툽 (Maktub)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 93,
+    "title": "가까운 듯 먼 그대여",
+    "artist": "카더가든",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 94,
+    "title": "Heavy Serenade",
+    "artist": "NMIXX",
+    "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 95,
+    "title": "눈을 감아도(2026)",
+    "artist": "순순희 (지환)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 96,
+    "title": "청혼하지 않을 이유를 못 찾았어",
+    "artist": "이무진",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 97,
+    "title": "하루하루",
+    "artist": "BIGBANG (빅뱅)",
+    "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 98,
+    "title": "Guitarist",
+    "artist": "도경수 (D.O.)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 99,
+    "title": "사계, 그리고 너",
+    "artist": "이창섭",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "rank": 100,
     "title": "Cruel Summer",
     "artist": "Taylor Swift",
     "genre": "발라드"
@@ -574,39 +806,511 @@ const SONG_DATABASE = [
   {
     "year": 2026,
     "month": 10,
-    "rank": 72,
-    "title": "다정히 내 이름을 부르면",
-    "artist": "경서예지 & 전건호",
+    "rank": 1,
+    "title": "퇴사할게여 (Narr. 기안84)",
+    "artist": "소연 (SOYEON)",
     "genre": "발라드"
   },
   {
     "year": 2026,
     "month": 10,
-    "rank": 73,
-    "title": "슬픈 초대장",
-    "artist": "순순희 (지환)",
+    "rank": 2,
+    "title": "LOVE ATTACK",
+    "artist": "RESCENE (리센느)",
     "genre": "발라드"
   },
   {
     "year": 2026,
     "month": 10,
-    "rank": 74,
-    "title": "희재",
+    "rank": 3,
+    "title": "꿈꾸던 어른이 되었나요?",
+    "artist": "머무르",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 4,
+    "title": "갑자기",
+    "artist": "아이오아이 (I.O.I)",
+    "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 5,
+    "title": "NEON",
+    "artist": "A2O & A2O LITE",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 6,
+    "title": "BAD",
+    "artist": "ATEEZ (에이티즈)",
+    "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 7,
+    "title": "REDRED",
+    "artist": "CORTIS (코르티스)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 8,
+    "title": "Drowning",
+    "artist": "WOODZ",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 9,
+    "title": "Pretty Girl",
+    "artist": "RESCENE (리센느)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 10,
+    "title": "Deja Vu",
+    "artist": "RESCENE (리센느)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 11,
+    "title": "마음의 숲",
+    "artist": "조선힙합",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 12,
+    "title": "It's Me",
+    "artist": "아일릿(ILLIT)",
+    "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 13,
+    "title": "사랑하게 될 거야",
+    "artist": "한로로",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 14,
+    "title": "LEMONADE",
+    "artist": "aespa",
+    "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 15,
+    "title": "만찬가",
+    "artist": "태연 (TAEYEON)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 16,
+    "title": "생각을 멈추다 보면",
+    "artist": "최유리",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 17,
+    "title": "Good Goodbye",
+    "artist": "화사 (HWASA)",
+    "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 18,
+    "title": "캐치 캐치",
+    "artist": "YENA (최예나)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 19,
+    "title": "Popcorn",
+    "artist": "도경수 (D.O.)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 20,
+    "title": "소문의 낙원",
+    "artist": "AKMU (악뮤)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 21,
+    "title": "타임캡슐",
+    "artist": "다비치",
+    "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 22,
+    "title": "0＋0",
+    "artist": "한로로",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 23,
+    "title": "내게 사랑이 뭐냐고 물어본다면",
+    "artist": "로이킴",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 24,
+    "title": "BiiiG",
+    "artist": "BIGBANG (빅뱅)",
+    "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 25,
+    "title": "기쁨, 슬픔, 아름다운 마음",
+    "artist": "AKMU (악뮤)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 26,
+    "title": "어제보다 슬픈 오늘",
+    "artist": "우디 (Woody)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 27,
+    "title": "모르시나요 (Prod. by 로코베리)",
+    "artist": "조째즈",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 28,
+    "title": "봄 내음보다 너를",
+    "artist": "김나영",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 29,
+    "title": "Skibidi",
+    "artist": "소녀시대-효리수 (Girls' Generation-HRS)",
+    "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 30,
+    "title": "RUDE!",
+    "artist": "Hearts2Hearts (하츠투하츠)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 31,
+    "title": "BANG BANG",
+    "artist": "IVE (아이브)",
+    "genre": "록/밴드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 32,
+    "title": "너에게 닿기를",
+    "artist": "10CM",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 33,
+    "title": "청춘만화",
+    "artist": "이무진",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 34,
+    "title": "너의 모든 순간",
     "artist": "성시경",
     "genre": "발라드"
   },
   {
     "year": 2026,
     "month": 10,
-    "rank": 75,
-    "title": "첫 만남은 계획대로 되지 않아",
-    "artist": "TWS (투어스)",
+    "rank": 35,
+    "title": "뛰어(JUMP)",
+    "artist": "BLACKPINK",
     "genre": "댄스"
   },
   {
     "year": 2026,
     "month": 10,
-    "rank": 76,
+    "rank": 36,
+    "title": "어떻게 이별까지 사랑하겠어, 널 사랑하는 거지",
+    "artist": "AKMU (악뮤)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 37,
+    "title": "벌써 일년",
+    "artist": "브라운 아이즈",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 38,
+    "title": "404 (New Era)",
+    "artist": "KiiiKiii (키키)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 39,
+    "title": "Golden",
+    "artist": "HUNTR/X & EJAE & Audrey Nuna & REI AMI & KPop Demon Hunters Cast",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 40,
+    "title": "멸종위기사랑",
+    "artist": "이찬혁",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 41,
+    "title": "여름아 부탁해",
+    "artist": "볼빨간사춘기",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 42,
+    "title": "Blue Valentine",
+    "artist": "NMIXX",
+    "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 43,
+    "title": "HAPPY",
+    "artist": "DAY6 (데이식스)",
+    "genre": "록/밴드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 44,
+    "title": "천상연",
+    "artist": "이창섭",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 45,
+    "title": "한 페이지가 될 수 있게",
+    "artist": "DAY6 (데이식스)",
+    "genre": "록/밴드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 46,
+    "title": "주저하는 연인들을 위해",
+    "artist": "잔나비",
+    "genre": "록/밴드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 47,
+    "title": "Dear my crazy soulmate",
+    "artist": "아이유 (IU)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 48,
+    "title": "toxic till the end",
+    "artist": "로제 (ROSÉ)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 49,
+    "title": "Whiplash",
+    "artist": "aespa",
+    "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 50,
+    "title": "시작의 아이",
+    "artist": "마크툽 (Maktub)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 51,
+    "title": "나는 반딧불",
+    "artist": "황가람",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 52,
+    "title": "그대 작은 나의 세상이 되어",
+    "artist": "카더가든",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 53,
+    "title": "소나기",
+    "artist": "이클립스 (ECLIPSE)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 54,
+    "title": "HOME SWEET HOME (Feat. 태양 & 대성)",
+    "artist": "G-DRAGON",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 55,
+    "title": "입춘",
+    "artist": "한로로",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 56,
+    "title": "예뻤어",
+    "artist": "DAY6 (데이식스)",
+    "genre": "록/밴드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 57,
+    "title": "노스탈지아",
+    "artist": "BIG Naughty (서동현)",
+    "genre": "힙합"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 58,
+    "title": "연애의 조건 (Love Options)",
+    "artist": "베스티",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 59,
+    "title": "모든 날, 모든 순간 (Every day, Every Moment)",
+    "artist": "폴킴",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 60,
+    "title": "Pretender",
+    "artist": "OFFICIAL HIGE DANDISM",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 61,
+    "title": "달리 표현할 수 없어요",
+    "artist": "로이킴",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 62,
+    "title": "에피소드",
+    "artist": "이무진",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 63,
+    "title": "CRASH",
+    "artist": "ALLDAY PROJECT",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 64,
     "title": "참 다행이야",
     "artist": "에스파파(S.Papa.)",
     "genre": "발라드"
@@ -614,39 +1318,15 @@ const SONG_DATABASE = [
   {
     "year": 2026,
     "month": 10,
-    "rank": 77,
-    "title": "Stay",
-    "artist": "The Kid LAROI & Justin Bieber",
-    "genre": "발라드"
+    "rank": 65,
+    "title": "Welcome to the Show",
+    "artist": "DAY6 (데이식스)",
+    "genre": "록/밴드"
   },
   {
     "year": 2026,
     "month": 10,
-    "rank": 78,
-    "title": "Heavy Serenade",
-    "artist": "NMIXX",
-    "genre": "댄스"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 79,
-    "title": "숲",
-    "artist": "최유리",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 80,
-    "title": "눈을 감아도(2026)",
-    "artist": "순순희 (지환)",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 81,
+    "rank": 66,
     "title": "그대만 있다면 (여름날 우리 X 너드커넥션 (Nerd Connection))",
     "artist": "너드커넥션 (Nerd Connection)",
     "genre": "발라드"
@@ -654,25 +1334,145 @@ const SONG_DATABASE = [
   {
     "year": 2026,
     "month": 10,
+    "rank": 67,
+    "title": "Die With A Smile",
+    "artist": "Lady Gaga & Bruno Mars",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 68,
+    "title": "이 별로부터",
+    "artist": "아이유 (IU)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 69,
+    "title": "다정히 내 이름을 부르면",
+    "artist": "경서예지 & 전건호",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 70,
+    "title": "APT.",
+    "artist": "로제 (ROSÉ) & Bruno Mars",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 71,
+    "title": "숲",
+    "artist": "최유리",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 72,
+    "title": "사랑인가 봐",
+    "artist": "멜로망스 (MeloMance)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 73,
+    "title": "like JENNIE",
+    "artist": "제니 (JENNIE)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 74,
+    "title": "떠나가요, 떠나지마요 : 시대를 초월한 마음",
+    "artist": "순순희 (기태) & 백예슬",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 75,
+    "title": "어땠을까 (Feat. 박정현)",
+    "artist": "싸이 (Psy)",
+    "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 76,
+    "title": "희재",
+    "artist": "성시경",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 77,
+    "title": "붉은 노을",
+    "artist": "BIGBANG (빅뱅)",
+    "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 78,
+    "title": "사건의 지평선",
+    "artist": "윤하 (YOUNHA)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 79,
+    "title": "Love Love Love (Feat. Yoong Jin of Casker))",
+    "artist": "에픽하이 (EPIK HIGH)",
+    "genre": "힙합"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 80,
+    "title": "REBEL HEART",
+    "artist": "IVE (아이브)",
+    "genre": "록/밴드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 81,
+    "title": "MY LOVE (2025)",
+    "artist": "이예은 & 아샤트리 & 전건호",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
     "rank": 82,
-    "title": "심 (心)",
-    "artist": "DK (디셈버)",
+    "title": "슬픈 초대장",
+    "artist": "순순희 (지환)",
     "genre": "발라드"
   },
   {
     "year": 2026,
     "month": 10,
     "rank": 83,
-    "title": "시작의 아이 ❍",
-    "artist": "박다혜 & 마크툽 (Maktub)",
+    "title": "어른",
+    "artist": "Sondia",
     "genre": "발라드"
   },
   {
     "year": 2026,
     "month": 10,
     "rank": 84,
-    "title": "FAMOUS",
-    "artist": "ALLDAY PROJECT",
+    "title": "Pop Off Pop Off",
+    "artist": "KiiiKiii (키키)",
     "genre": "발라드"
   },
   {
@@ -687,54 +1487,22 @@ const SONG_DATABASE = [
     "year": 2026,
     "month": 10,
     "rank": 86,
-    "title": "그래 늦지 않았어 (2025)",
-    "artist": "아샤트리 & 이예은 & 전건호",
+    "title": "심 (心)",
+    "artist": "DK (디셈버)",
     "genre": "발라드"
   },
   {
     "year": 2026,
     "month": 10,
     "rank": 87,
-    "title": "Flashback",
-    "artist": "엔플라잉 (N.Flying)",
-    "genre": "록/밴드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 88,
-    "title": "어른",
-    "artist": "Sondia",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 89,
-    "title": "내 이름 맑음",
+    "title": "고민중독",
     "artist": "QWER",
     "genre": "록/밴드"
   },
   {
     "year": 2026,
     "month": 10,
-    "rank": 90,
-    "title": "나는 아픈 건 딱 질색이니까",
-    "artist": "i-dle (아이들)",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 91,
-    "title": "WDA (Whole Different Animal) (Feat. G-DRAGON)",
-    "artist": "aespa",
-    "genre": "댄스"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 92,
+    "rank": 88,
     "title": "사랑은 늘 도망가",
     "artist": "임영웅",
     "genre": "트로트"
@@ -742,47 +1510,15 @@ const SONG_DATABASE = [
   {
     "year": 2026,
     "month": 10,
-    "rank": 93,
-    "title": "Supernova",
-    "artist": "aespa",
-    "genre": "댄스"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 94,
-    "title": "청혼하지 않을 이유를 못 찾았어",
-    "artist": "이무진",
+    "rank": 89,
+    "title": "Stay",
+    "artist": "The Kid LAROI & Justin Bieber",
     "genre": "발라드"
   },
   {
     "year": 2026,
     "month": 10,
-    "rank": 95,
-    "title": "Dynamite",
-    "artist": "방탄소년단",
-    "genre": "댄스"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 96,
-    "title": "TOO BAD (Feat. Anderson .Paak)",
-    "artist": "G-DRAGON",
-    "genre": "발라드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 97,
-    "title": "I AM",
-    "artist": "IVE (아이브)",
-    "genre": "록/밴드"
-  },
-  {
-    "year": 2026,
-    "month": 10,
-    "rank": 98,
+    "rank": 90,
     "title": "헤어지자 말해요",
     "artist": "박재정",
     "genre": "발라드"
@@ -790,7 +1526,23 @@ const SONG_DATABASE = [
   {
     "year": 2026,
     "month": 10,
-    "rank": 99,
+    "rank": 91,
+    "title": "FAMOUS",
+    "artist": "ALLDAY PROJECT",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 92,
+    "title": "시작의 아이 ❍",
+    "artist": "박다혜 & 마크툽 (Maktub)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 93,
     "title": "가까운 듯 먼 그대여",
     "artist": "카더가든",
     "genre": "발라드"
@@ -798,10 +1550,58 @@ const SONG_DATABASE = [
   {
     "year": 2026,
     "month": 10,
-    "rank": 100,
+    "rank": 94,
+    "title": "Heavy Serenade",
+    "artist": "NMIXX",
+    "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 95,
+    "title": "눈을 감아도(2026)",
+    "artist": "순순희 (지환)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 96,
+    "title": "청혼하지 않을 이유를 못 찾았어",
+    "artist": "이무진",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 97,
     "title": "하루하루",
     "artist": "BIGBANG (빅뱅)",
     "genre": "댄스"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 98,
+    "title": "Guitarist",
+    "artist": "도경수 (D.O.)",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 99,
+    "title": "사계, 그리고 너",
+    "artist": "이창섭",
+    "genre": "발라드"
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "rank": 100,
+    "title": "Cruel Summer",
+    "artist": "Taylor Swift",
+    "genre": "발라드"
   },
   {
     "year": 2026,
